@@ -1,9 +1,44 @@
 ---
 name: Prophet Inequality for Subadditive CA
 contributor: Paul Duetting
+status: resolved-preprint
+claims:
+  - ref: "Yang Cai, Vineet Gupta, Yanchen Jiang, Christopher Liaw, Aranyak Mehta, Grigoris Velegkas, Di Wang, and Mingfei Zhao. Nearly Tight O(log log log m) Prophet Inequalities for Subadditive Combinatorial Auctions."
+    url: https://github.com/google-research/google-research/tree/master/cogentic_research_papers/subadditive_prophet_inequalities
+    date: 2026-11-24
+    venue: Preprint (GitHub)
+    outcome: resolved
+    ai_assisted: true
+    lean: none
+  - ref: "Dimitris Fotakis, Konstantinos Kritharidis, Charalampos Platanos, and Thanos Tolias. Nearly Tight Bounds for Static Item Prices in Subadditive Combinatorial Auctions."
+    url: https://github.com/harrisp28/Nearly-Tight-Bounds-for-Static-Item-Pricing-in-Subadditive-Combinatorial-Auctions/blob/main/subadditive.pdf
+    date: 2026-11-20
+    venue: Preprint (GitHub)
+    outcome: resolved
+    ai_assisted: true
+    lean: none
 ---
 
 ## Constant-Factor Prophet Inequality for Subadditive Combinatorial Auctions via Static Item Pricing
+
+> [!NOTE]
+> **Status: resolved (preprint).** Two independent, concurrent preprints answer
+> the research goal in the negative: no such constant $C$ exists. Cai, Gupta,
+> Jiang, Liaw, Mehta, Velegkas, Wang, and Zhao
+> ([preprint](https://github.com/google-research/google-research/tree/master/cogentic_research_papers/subadditive_prophet_inequalities),
+> November 2026) and Fotakis, Kritharidis, Platanos, and Tolias
+> ([preprint](https://github.com/harrisp28/Nearly-Tight-Bounds-for-Static-Item-Pricing-in-Subadditive-Combinatorial-Auctions/blob/main/subadditive.pdf),
+> November 2026) both show that static item prices achieve an
+> $O(\log\log\log m)$-approximation, improving the $O(\log\log m)$ bound cited
+> below. Both also construct two-buyer instances, with a fixed and known arrival
+> order, on which no static item prices do better than an
+> $\Omega(\log\log\log m / \log\log\log\log m)$-approximation. The lower bound
+> holds even with seller-favorable tie-breaking, and hence for any tie-breaking
+> rule. Together these determine the optimal ratio up to a
+> $\log\log\log\log m$ factor.
+> *Qualifications:* a $\log\log\log\log m$ gap remains between the upper and
+> lower bounds. Neither preprint is on arXiv or peer reviewed yet; no Lean
+> formalization.
 
 ### Problem Description
 

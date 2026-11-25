@@ -24,7 +24,7 @@ Benchmark suite of open research challenges in Economics and Computation (EconCS
 | MMS Approximation and Truthful Fair Allocation | Moshe Babaioff | Open | — | [mms-approximation-and-truthful-fair-allocation](mms-approximation-and-truthful-fair-allocation/PROBLEM.md) |
 | Online Submodular Welfare in Random Order | Vahab Mirrokni | Open | — | [online-submodular-welfare-in-random-order](online-submodular-welfare-in-random-order/PROBLEM.md) |
 | PCP for PPAD | Aviad Rubinstein | Resolved (preprint) | Partial | [pcp-for-ppad](pcp-for-ppad/PROBLEM.md) |
-| Prophet Inequality for Subadditive CA | Paul Duetting | Open | — | [prophet-inequality-for-subadditive-ca](prophet-inequality-for-subadditive-ca/PROBLEM.md) |
+| Prophet Inequality for Subadditive CA | Paul Duetting | Resolved (preprint) | None | [prophet-inequality-for-subadditive-ca](prophet-inequality-for-subadditive-ca/PROBLEM.md) |
 | Query Complexity of Tarski Fixed Points | Aviad Rubinstein | Resolved (preprint) | None | [query-complexity-of-tarski](query-complexity-of-tarski/PROBLEM.md) |
 | Revelation Gap for MHR Pricing from One Sample | Jason Hartline | Open | — | [revelation-gap-mhr-pricing](revelation-gap-mhr-pricing/PROBLEM.md) |
 | Revelation Gap for Public-Budget Welfare Maximization | Jason Hartline | Open | — | [revelation-gap-public-budget-welfare](revelation-gap-public-budget-welfare/PROBLEM.md) |
