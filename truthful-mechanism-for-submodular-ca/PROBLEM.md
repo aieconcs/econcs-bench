@@ -39,7 +39,7 @@ $$
 \text{maximize} \quad \sum_{i=1}^n v_i(S_i).
 $$
 
-The valuations are private information of the bidders, accessed through **demand oracle queries**: given a price vector $p \in \mathbb{R}^m\_{\geq 0}$, the oracle for bidder $i$ returns $S^* \in \arg\max\_{S \subseteq M} \left(v_i(S) - \sum_{j \in S} p_j\right)$.
+The valuations are private information of the bidders, accessed through **demand oracle queries**: given a price vector $p \in \mathbb{R}^m\_{\geq 0}$, the oracle for bidder $i$ returns $S^{\ast} \in \arg\max\_{S \subseteq M} \left(v_i(S) - \sum_{j \in S} p_j\right)$.
 
 A mechanism is **(universally) truthful** if it is a probability distribution over deterministic truthful mechanisms—i.e., no bidder can improve their outcome by misreporting their valuation, regardless of the mechanism's random coins.
 

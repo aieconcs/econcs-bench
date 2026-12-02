@@ -41,8 +41,8 @@ formalized as follows:
 
 **The Tarski Problem**: Given black-box (query) access to a monotone function  
 $f: [N]^d \rightarrow [N]^d$ on the $d$-dimensional grid with side length $N$  
-(where $x \leq y$ iff $x_i \leq y_i$ for all $i$), find a fixed point $x^*$  
-such that $f(x^*) = x^*$.
+(where $x \leq y$ iff $x_i \leq y_i$ for all $i$), find a fixed point $x^{\ast}$  
+such that $f(x^{\ast}) = x^{\ast}$.
 
 Tarski's theorem guarantees that such a fixed point exists. The fundamental  
 question is: **How many queries to $f$ are necessary and sufficient to find a  

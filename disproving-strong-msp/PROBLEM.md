@@ -28,7 +28,7 @@ claims:
 > ordinal algorithm, using only comparisons and independence queries on arrived
 > elements and running in expected polynomial time, that selects each element of
 > an optimal base with probability at least $1/e$ on every matroid. Hence
-> $\alpha^*(\mathcal{M}) \geq 1/e$ for all $\mathcal{M}$. Abdi, Banihashem,
+> $\alpha^{\ast}(\mathcal{M}) \geq 1/e$ for all $\mathcal{M}$. Abdi, Banihashem,
 > Hajiaghayi, Huang, Mittal, and Singla
 > ([arXiv:2611.08869](https://arxiv.org/abs/2611.08869), November 2026) give a
 > unified treatment of this result. Earlier steps: Singla
@@ -63,14 +63,14 @@ $$
 where $\mathrm{OPT}(\mathcal{M}, w) = \max_{B \in \mathcal{B}} \sum_{e \in B} w(e)$ is the maximum weight of any base, and the expectation is over the random arrival order $\sigma$. The **optimal competitive ratio** for matroid $\mathcal{M}$ is:
 
 $$
-\alpha^*(\mathcal{M}) = \sup_{\mathcal{A}} \alpha(\mathcal{A}, \mathcal{M}).
+\alpha^{\ast}(\mathcal{M}) = \sup_{\mathcal{A}} \alpha(\mathcal{A}, \mathcal{M}).
 $$
 
 ### The Conjectures
 
-**Matroid Secretary Conjecture (MSC)** (Babaioff, Immorlica, and Kleinberg, 2007): There exists a universal constant $c > 0$ such that for every matroid $\mathcal{M}$, $\alpha^*(\mathcal{M}) \geq c$.
+**Matroid Secretary Conjecture (MSC)** (Babaioff, Immorlica, and Kleinberg, 2007): There exists a universal constant $c > 0$ such that for every matroid $\mathcal{M}$, $\alpha^{\ast}(\mathcal{M}) \geq c$.
 
-**Strong Matroid Secretary Conjecture (SMSC)**: For every matroid $\mathcal{M}$, $\alpha^*(\mathcal{M}) \geq 1/e$.
+**Strong Matroid Secretary Conjecture (SMSC)**: For every matroid $\mathcal{M}$, $\alpha^{\ast}(\mathcal{M}) \geq 1/e$.
 
 The SMSC generalizes the classical secretary problem: for $U\_{n,1}$ (the rank-1 uniform matroid — pick at most one element), the optimal competitive ratio is exactly $1/e$ as $n \to \infty$, achieved by the classic "wait-then-pick" algorithm that rejects the first $\lfloor n/e \rfloor$ elements and then accepts the first element exceeding all previously seen values. Since any matroid contains $U\_{n,1}$ as a restriction (by considering a single element), $1/e$ is the best possible target for a universal guarantee.
 
@@ -100,7 +100,7 @@ The best known competitive ratio for general matroids is $\Omega(1/\log \log r)$
 | Gammoids | $O(1)$ | Soto (2011) |
 
 **Lower bounds (impossibility results):**
-- The classical secretary problem gives $\alpha^*(U\_{n,1}) = 1/e$, which is **tight**: no algorithm achieves competitive ratio $> 1/e$ for $U\_{n,1}$, and the optimal algorithm matches this.
+- The classical secretary problem gives $\alpha^{\ast}(U\_{n,1}) = 1/e$, which is **tight**: no algorithm achieves competitive ratio $> 1/e$ for $U\_{n,1}$, and the optimal algorithm matches this.
 - There are **no known impossibility results** ruling out a $1/e$-competitive algorithm when the matroid is known. The SMSC is neither proved nor disproved.
 
 ### Research Goal
@@ -108,7 +108,7 @@ The best known competitive ratio for general matroids is $\Omega(1/\log \log r)$
 **Primary Goal:** Disprove the Strong Matroid Secretary Conjecture by exhibiting a  matroid $\mathcal{M}$ for which no online algorithm can achieve competitive ratio $1/e$. Formally, show that there exists a matroid $\mathcal{M}$ and a constant $\varepsilon > 0$ such that:
 
 $$
-\alpha^*(\mathcal{M}) \leq \frac{1}{e} - \varepsilon.
+\alpha^{\ast}(\mathcal{M}) \leq \frac{1}{e} - \varepsilon.
 $$
 
 That is, for every algorithm $\mathcal{A}$, there exists a weight function $w$ such that:
@@ -134,19 +134,19 @@ An **ordinal algorithm** is one whose accept/reject decisions depend only on:
 The **ordinal competitive ratio** is:
 
 $$
-\alpha^*_{\mathrm{ord}}(\mathcal{M}) = \sup_{\mathcal{A} \text{ ordinal}} \;\inf_{w : E \to \mathbb{R}_{\geq 0}} \;\frac{\mathbb{E}_\sigma[\mathcal{A}(\mathcal{M}, w, \sigma)]}{\mathrm{OPT}(\mathcal{M}, w)}.
+\alpha^{\ast}_{\mathrm{ord}}(\mathcal{M}) = \sup_{\mathcal{A} \text{ ordinal}} \;\inf_{w : E \to \mathbb{R}_{\geq 0}} \;\frac{\mathbb{E}_\sigma[\mathcal{A}(\mathcal{M}, w, \sigma)]}{\mathrm{OPT}(\mathcal{M}, w)}.
 $$
 
-Since ordinal algorithms are a subset of all algorithms, $\alpha^*_{\mathrm{ord}}(\mathcal{M}) \leq \alpha^*(\mathcal{M})$ for all $\mathcal{M}$.
+Since ordinal algorithms are a subset of all algorithms, $\alpha^{\ast}_{\mathrm{ord}}(\mathcal{M}) \leq \alpha^{\ast}(\mathcal{M})$ for all $\mathcal{M}$.
 
-**Key observation for rank 1:** For $U\_{n,1}$, the classical optimal algorithm ("skip $\lfloor n/e \rfloor$, then pick the next record") is inherently ordinal — it uses only comparisons, never actual values. Therefore $\alpha^*\_{\mathrm{ord}}(U\_{n,1}) = \alpha^*(U\_{n,1}) = 1/e$, and there is no separation between ordinal and cardinal algorithms for rank 1\.
+**Key observation for rank 1:** For $U\_{n,1}$, the classical optimal algorithm ("skip $\lfloor n/e \rfloor$, then pick the next record") is inherently ordinal — it uses only comparisons, never actual values. Therefore $\alpha^{\ast}\_{\mathrm{ord}}(U\_{n,1}) = \alpha^{\ast}(U\_{n,1}) = 1/e$, and there is no separation between ordinal and cardinal algorithms for rank 1\.
 
 **Why ordinal is easier to attack for higher rank:** For matroids of rank $r \geq 2$, cardinal algorithms can use the actual numerical weights to set thresholds, estimate the optimal value, or calibrate acceptance probabilities — strategies unavailable to ordinal algorithms. An ordinal algorithm that must select multiple elements faces an inherent information bottleneck: knowing only that element $e$ is the "3rd best seen so far" provides no information about how $w(e)$ compares to the maximum weight, which affects how much accepting $e$ costs in the competitive ratio.
 
 **Goal for the ordinal version:** Find a matroid $\mathcal{M}$ of rank $r \geq 2$ such that:
 
 $$
-\alpha^*_{\mathrm{ord}}(\mathcal{M}) < \frac{1}{e}.
+\alpha^{\ast}_{\mathrm{ord}}(\mathcal{M}) < \frac{1}{e}.
 $$
 
 This means showing that for every ordinal algorithm $\mathcal{A}$, there exists a weight vector $w$ (consistent with the orderings the algorithm might observe) such that $\mathbb{E}[\mathcal{A}]/\mathrm{OPT} < 1/e - \varepsilon$.
