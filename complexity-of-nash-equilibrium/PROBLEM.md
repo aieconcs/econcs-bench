@@ -12,22 +12,22 @@ In non-cooperative game theory, a finite game in normal form consists of a set o
 
 When each player $j \in N$ chooses a strategy $a_j \in S_j$, the joint strategy vector $\boldsymbol{a}=(a_1,\ldots,a_n) \in \prod_{j=1}^n S_j$ determines the outcome. Player $i$'s payoff for an outcome $\boldsymbol{a}$ is given by their utility $u_i(\boldsymbol{a})$, where $u_i : \prod_{j=1}^n S_j \to \mathbb{R}$ is the player's **utility function**.
 
-Players can randomize over their strategy choices. A **mixed strategy** $x_i$ for player $i$ is a probability distribution over their set of pure strategies $S_i$, represented by a vector $x_i = (x_{i,a_i})_{a_i \in S_i} \in \Delta(S_i)$ where $x_{i,a_i} \geq 0$ and $\sum_{a_i \in S_i} x_{i,a_i} = 1$. Under a mixed strategy profile $x=(x_1,\ldots,x_n)$, player $i$'s expected utility is given by:
+Players can randomize over their strategy choices. A **mixed strategy** $x_i$ for player $i$ is a probability distribution over their set of pure strategies $S_i$, represented by a vector $x_i = (x_{i,a_i})\_{a_i \in S_i} \in \Delta(S_i)$ where $x_{i,a_i} \geq 0$ and $\sum_{a_i \in S_i} x_{i,a_i} = 1$. Under a mixed strategy profile $x=(x_1,\ldots,x_n)$, player $i$'s expected utility is given by:
 
 $$
 u_i(x) = \sum_{\boldsymbol{a} \in \prod S_j} \left( \prod_{j=1}^n x_{j, a_j} \right) u_i(\boldsymbol{a}).
 $$
 
-A **Nash equilibrium** is a mixed strategy profile $x^*=(x_1^*,\ldots,x_n^*)$ such that no player can gain by unilaterally deviating to another strategy:
+A **Nash equilibrium** is a mixed strategy profile $x^{\ast}=(x_1^{\ast},\ldots,x_n^{\ast})$ such that no player can gain by unilaterally deviating to another strategy:
 
 $$
-u_i(x_i^*, x_{-i}^*) \geq u_i(x_i, x_{-i}^*) \quad \text{for all } i \in N \text{ and } x_i \in \Delta(S_i).
+u_i(x_i^{\ast}, x_{-i}^{\ast}) \geq u_i(x_i, x_{-i}^{\ast}) \quad \text{for all } i \in N \text{ and } x_i \in \Delta(S_i).
 $$
 
-By Nash's existence theorem (1950), every finite game possesses at least one Nash equilibrium. For an approximation parameter $\varepsilon > 0$, an **$\varepsilon$-approximate Nash equilibrium** is a profile $x^*$ where no player can increase their expected payoff by more than $\varepsilon$ via a unilateral deviation:
+By Nash's existence theorem (1950), every finite game possesses at least one Nash equilibrium. For an approximation parameter $\varepsilon > 0$, an **$\varepsilon$-approximate Nash equilibrium** is a profile $x^{\ast}$ where no player can increase their expected payoff by more than $\varepsilon$ via a unilateral deviation:
 
 $$
-u_i(x_i^*, x_{-i}^*) \geq u_i(x_i, x_{-i}^*) - \varepsilon \quad \text{for all } i \in N \text{ and } x_i \in \Delta(S_i).
+u_i(x_i^{\ast}, x_{-i}^{\ast}) \geq u_i(x_i, x_{-i}^{\ast}) - \varepsilon \quad \text{for all } i \in N \text{ and } x_i \in \Delta(S_i).
 $$
 
 ### Known Results
