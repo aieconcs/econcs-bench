@@ -1,8 +1,15 @@
 ---
 name: Complexity of Envy-Free Cake Cutting
 contributor: Ariel Procaccia
-status: partial
+status: resolved-preprint
 claims:
+  - ref: "Haris Aziz, Simina Brânzei, Alireza Farhadi, MohammadTaghi Hajiaghayi, Simon Mackenzie, Ariel D. Procaccia, Alexandros Psomas, Prasanna Ramakrishnan, Nisarg Shah, Mashbat Suzuki, and Qilin Ye (contributors). Tight Deterministic Bounds for Exact Envy-Free Cake Cutting."
+    url: https://hexagonmath.org/2612.00180
+    date: 2026-12-02
+    venue: Hexagon preprint
+    outcome: resolved
+    ai_assisted: true
+    lean: partial
   - ref: "Qilin Ye and Yannan Bai. Cutting Down the Tower: Single-Exponential Envy-Free Cake Cutting."
     url: https://arxiv.org/abs/2609.05191
     date: 2026-09-04
@@ -29,24 +36,33 @@ claims:
 ## The Complexity of Envy-Free Cake Cutting
 
 > [!NOTE]
-> **Status: partial progress.** Three recent preprints greatly narrow the gap
-> from the upper-bound side. Ye and Bai
-> ([arXiv:2609.05191](https://arxiv.org/abs/2609.05191), September 2026) give a
-> deterministic protocol using $n^{O(1)}2^n$ RW queries, the first
-> single-exponential bound. Mackenzie and Suzuki
-> ([arXiv:2610.28535](https://arxiv.org/abs/2610.28535), October 2026) give a
-> randomized (Las Vegas) protocol using $\widetilde{O}(n^{30})$ expected queries.
-> Farhadi and Hajiaghayi ([arXiv:2611.11424](https://arxiv.org/abs/2611.11424),
-> November 2026) improve this to $O(n^{12}\log n)$ expected queries, for both
-> cake and chores. They also show that any exact protocol with fixed positive
-> success probability needs $\Omega(n^2)$ expected queries, so the $\Omega(n^2)$
-> lower bound extends to randomized protocols.
-> *Qualifications:* the lower bound is not improved in order, and the
-> deterministic gap between $\Omega(n^2)$ and $n^{O(1)}2^n$ remains open,
-> including whether polynomially many queries suffice deterministically. Not yet
-> peer reviewed. Farhadi and Hajiaghayi report a
+> **Status: resolved (preprint).** *Tight Deterministic Bounds for Exact
+> Envy-Free Cake Cutting* ([Hexagon:2612.00180](https://hexagonmath.org/2612.00180),
+> December 2026) shows that the deterministic query complexity of exact
+> envy-free cake cutting in the RW model is $\Theta(n^3)$. It gives a
+> deterministic protocol that returns a complete, exactly envy-free allocation
+> using $O(n^3)$ queries, and a matching $\Omega(n^3)$ lower bound for
+> deterministic protocols that holds even for valuations with smooth densities
+> arbitrarily close to uniform. The manuscript intentionally lists contributors
+> rather than human authors (Aziz, Brânzei, Farhadi, Hajiaghayi, Mackenzie,
+> Procaccia, Psomas, Ramakrishnan, Shah, Suzuki, and Ye); its proofs were
+> developed primarily by GPT-6.2 Astra. Earlier steps: Ye and Bai
+> ([arXiv:2609.05191](https://arxiv.org/abs/2609.05191)) gave the first
+> single-exponential deterministic bound, $n^{O(1)}2^n$; Mackenzie and Suzuki
+> ([arXiv:2610.28535](https://arxiv.org/abs/2610.28535)) gave a randomized
+> protocol using $\widetilde{O}(n^{30})$ expected queries; and Farhadi and
+> Hajiaghayi ([arXiv:2611.11424](https://arxiv.org/abs/2611.11424)) improved this
+> to $O(n^{12}\log n)$ expected queries and extended the $\Omega(n^2)$ lower bound
+> to randomized protocols.
+> *Qualifications:* the tight $\Theta(n^3)$ bound is for deterministic
+> protocols; for randomized protocols, the best known lower bound is
+> $\Omega(n^2)$. Not yet peer reviewed. The lower bound and two intermediate
+> upper bounds are formalized in Lean
+> ([repository](https://github.com/YQL-Skorpion/cubic-EF-cake-cutting-slop)); the
+> formalization of the final $O(n^3)$ deterministic upper bound is in progress.
+> Farhadi and Hajiaghayi also report a
 > [Lean formalization](https://github.com/farhadi94/envy-free-division) of their
-> main results; the other two papers have none.
+> results.
 
 ### Problem Description
 

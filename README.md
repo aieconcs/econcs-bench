@@ -11,7 +11,7 @@ Benchmark suite of open research challenges in Economics and Computation (EconCS
 | :--- | :--- | :--- | :--- | :--- |
 | Bayesian Security Games | Vincent Conitzer | Open | — | [bayesian-security-games](bayesian-security-games/PROBLEM.md) |
 | Black-Box Reductions to DSIC Mechanism Design | Brendan Lucier | Open | — | [black-box-dsic-mechanism-design](black-box-dsic-mechanism-design/PROBLEM.md) |
-| Complexity of Envy-Free Cake Cutting | Ariel Procaccia | Partial progress | Full | [envy-free-cake-cutting-complexity](envy-free-cake-cutting-complexity/PROBLEM.md) |
+| Complexity of Envy-Free Cake Cutting | Ariel Procaccia | Resolved (preprint) | Partial | [envy-free-cake-cutting-complexity](envy-free-cake-cutting-complexity/PROBLEM.md) |
 | Computational Complexity of Nash Equilibrium in General Games | Simina Brânzei | Open | — | [complexity-of-nash-equilibrium](complexity-of-nash-equilibrium/PROBLEM.md) |
 | Computing the Meaning of a Game | Christos Papadimitriou | Open | — | [meaning-of-a-game](meaning-of-a-game/PROBLEM.md) |
 | Deterministic CA for Subadditive Bidders | Shahar Dobzinski | Open | — | [deterministic-subadditive-ca](deterministic-subadditive-ca/PROBLEM.md) |
@@ -134,4 +134,4 @@ claims:
     lean: none              # none | statement | partial | full
 ```
 
-The `lean` field records whether the claimed result has been formalized in Lean: `none`, `statement` (main theorem stated but not proved), `partial` (supporting results machine-checked, main theorem not), or `full` (complete machine-checked proof).
+The `lean` field records whether the claimed result has been formalized in Lean: `none`, `statement` (main theorem stated but not proved), `partial` (supporting results machine-checked, main theorem not), or `full` (complete machine-checked proof). In the Benchmark Problems table, the Lean column shows the formalization level of the claim(s) on which the current status rests.
