@@ -2,13 +2,13 @@
 name: Query Complexity of Tarski
 contributor: Aviad Rubinstein
 rating: Hard
-status: resolved-preprint
+status: partial
 claims:
   - ref: "Xi Chen, Ruiquan Gao, Yuhao Li, Aviad Rubinstein, and Mihalis Yannakakis. Tarski Fixed Points in Quasi-FPT Queries."
     url: https://arxiv.org/abs/2610.07055
     date: 2026-10-05
     venue: arXiv preprint
-    outcome: resolved
+    outcome: partial
     ai_assisted: true
     lean: none
 ---
@@ -16,15 +16,18 @@ claims:
 ## Query Complexity of Tarski Fixed Points
 
 > [!NOTE]
-> **Status: resolved (preprint).** Chen, Gao, Li, Rubinstein, and Yannakakis
-> ([arXiv:2610.07055](https://arxiv.org/abs/2610.07055), October 2026) show that
-> for every $d \geq 3$,
-> $\Omega\big((\log N)^{\frac{1}{2}\lceil \log d \rceil}\big) \leq \mathrm{Tarski}(N,d) \leq O\big(5^d (\log N)^{\lceil \log d \rceil}\big)$.
-> This answers the central question below in the negative: the query complexity
-> is $(\log N)^{\Theta(\log d)}$ rather than $\log^{\Theta(d)} N$, and in
-> particular it is $\mathrm{poly}(\log N)$ for every fixed $d$ (goal (2)).
-> *Qualifications:* a constant-factor gap remains in the exponent, as does the
-> $5^d$ fixed-parameter factor. Not yet peer reviewed; no Lean formalization.
+> **Status: partial progress.** Chen, Gao, Li, Rubinstein, and Yannakakis
+> ([arXiv:2610.07055](https://arxiv.org/abs/2610.07055), October 2026) prove
+> that for every $d \geq 3$,
+> $\Omega\big((\log N / \mathrm{polylog}\, d)^{\lfloor \log_4(6d+4) \rfloor}\big) \leq \mathrm{Tarski}(N,d) \leq O\big(5^d (\log N)^{\lceil \log d \rceil}\big)$,
+> where the lower bound holds even for randomized algorithms and for functions
+> with a unique fixed point. For constant $d$ this gives
+> $(\log N)^{\Theta(\log d)}$: the query complexity is not $\log^{\Theta(d)} N$,
+> and it is $\mathrm{poly}(\log N)$ for every fixed $d$ (goal (2)).
+> *Qualifications:* these bounds settle the complexity only for constant
+> dimension. When $d$ grows with $N$, the $5^d$ factor and the constant-factor
+> gap between the exponents leave the question open (goal (3) below). Not yet
+> peer reviewed; no Lean formalization.
 
 ### Problem Description
 
@@ -121,6 +124,15 @@ fixed $d$, breaking the $\log^{\Theta(d)} N$ barrier.
 The current state of affairs leaves a significant gap: the lower bound is  
 $\tilde{\Omega}(d \cdot \log^2 N)$ while the upper bound is $O(\log^{\lceil  
 (d-1)/3 \rceil + 1} N)$, which for large $d$ is roughly $O(\log^{d/3} N)$.
+
+**(3) Non-constant dimension** (added December 2026). Determine the query  
+complexity as a joint function of $N$ and $d$ when $d$ may grow with $N$. The  
+bounds of Chen, Gao, Li, Rubinstein, and Yannakakis (see the Status note above)  
+give $(\log N)^{\Theta(\log d)}$ only for constant $d$. For growing $d$, a gap  
+remains between $\Omega\big((\log N / \mathrm{polylog}\, d)^{\lfloor \log_4(6d+4) \rfloor}\big)$  
+and $O\big(5^d (\log N)^{\lceil \log d \rceil}\big)$. For example, can the $5^d$  
+factor be reduced to $\mathrm{poly}(d)$, and can the exponents of the upper and  
+lower bounds be matched?
 
 ### Challenges
 
