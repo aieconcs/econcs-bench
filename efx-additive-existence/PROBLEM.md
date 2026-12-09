@@ -28,7 +28,7 @@ $$
 **Impossibility Results:**
 
 - Akrami, Mayorov, Mehlhorn, Srinivas, and Weidenbach (2026) used SAT-solving to construct a counterexample showing that exact EFX allocations do not always exist for $n\geq 3$ agents and $m\geq n+5$ items with submodular (and general monotone) valuations. These counterexamples explicitly rely on submodular/subadditive complementarities and do not apply to additive valuations.
-- Mackenzie and Suzuki (2026) provided a compact, human-verifiable counterexample for 3 agents and 8 items refuting EFX existence for weighted coverage (submodular) valuations, again not applicable to the additive case.
+- Mackenzie and Suzuki (2026) provided a compact, human-verifiable counterexample for 3 agents and 8 items refuting EFX existence for weighted coverage (submodular) valuations, again not applicable to the additive case. These two preprints were subsequently consolidated into Akrami, Mackenzie, Mayorov, Mehlhorn, Srinivas, Suzuki, and Weidenbach (2026).
 
 ### Research Goal
 
@@ -37,7 +37,7 @@ Do exact EFX allocations always exist for the canonical case of **additive valua
 ### Key References
 
 * Akrami, Hannaneh, Noga Alon, Bhaskar Ray Chaudhury, Jugal Garg, Kurt Mehlhorn, and Ruta Mehta. "EFX: a simpler approach and an (almost) optimal guarantee via rainbow cycle number." Operations Research (2024).
-* Akrami, Hannaneh, Ivan Mayorov, Kurt Mehlhorn, S. Srinivas, and Christoph Weidenbach. "A Counterexample to EFX: $n \ge 3$ Agents, $m \ge n+5$ Items, Submodular Valuations via SAT-Solving." arXiv Preprint (2026). Available at https://arxiv.org/abs/2604.18216.
+* Akrami, Hannaneh, Simon Mackenzie, Alexander Mayorov, Kurt Mehlhorn, Shreyas Srinivas, Mashbat Suzuki, and Christoph Weidenbach. "EFX Need Not Exist." arXiv Preprint (2026). Available at https://arxiv.org/abs/2604.18216 (consolidates arXiv:2604.18216v3 and arXiv:2605.06451).
 * Chaudhury, Bhaskar Ray, Jugal Garg, and Kurt Mehlhorn. "EFX Exists for Three Agents." Journal of the ACM (2024).
 * Plaut, Benjamin, and Tim Roughgarden. "Almost Envy-Freeness with General Valuations." SIAM Journal on Discrete Mathematics 34.2 (2020): 1039-1068.
 * Vishwa Prakash HV, Pratik Ghosal, Prajakta Nimbhorkar, Nithin Varma. "EFX Exists for Three Types of Agents", ACM EC 2025, Available at https://arxiv.org/abs/2410.13580.

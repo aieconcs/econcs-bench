@@ -39,7 +39,7 @@ Because exact EFX allocations are not guaranteed to exist for all valuation clas
 **Impossibility Results:**
 
 - Akrami, Mayorov, Mehlhorn, Srinivas, and Weidenbach (2026) used SAT-solving to construct a counterexample showing that in the case of goods, exact EFX allocations do not always exist for $n\geq 3$ agents and $m\geq n+5$ items with submodular (and general monotone) valuations. They also proved EFX does always exist for 3 agents with up to 7 items.
-- Mackenzie and Suzuki (2026) provided a compact, human-verifiable, and highly symmetric counterexample for 3 agents and 8 goods, refuting EFX existence for the well-structured class of weighted coverage (submodular) valuations.
+- Mackenzie and Suzuki (2026) provided a compact, human-verifiable, and highly symmetric counterexample for 3 agents and 8 goods, refuting EFX existence for the well-structured class of weighted coverage (submodular) valuations. These two preprints were subsequently consolidated into Akrami, Mackenzie, Mayorov, Mehlhorn, Srinivas, Suzuki, and Weidenbach (2026).
 - He and Tao (2026) showed that for the case of bads with additive costs, an exact EFX allocation is not guaranteed to exist.
 
 **Limits of Approximation:**
@@ -59,10 +59,10 @@ Even though there are now counterexamples demonstrating that exact EFX allocatio
 ### Key References
 
 * Akrami, Hannaneh, Noga Alon, Bhaskar Ray Chaudhury, Jugal Garg, Kurt Mehlhorn, and Ruta Mehta. "EFX: a simpler approach and an (almost) optimal guarantee via rainbow cycle number." Operations Research (2024).
-* Akrami, Hannaneh, Ivan Mayorov, Kurt Mehlhorn, S. Srinivas, and Christoph Weidenbach. "A Counterexample to EFX: $n \ge 3$ Agents, $m \ge n+5$ Items, Submodular Valuations via SAT-Solving." arXiv Preprint (2026). Available at https://arxiv.org/abs/2604.18216.
+* Akrami, Hannaneh, Simon Mackenzie, Alexander Mayorov, Kurt Mehlhorn, Shreyas Srinivas, Mashbat Suzuki, and Christoph Weidenbach. "EFX Need Not Exist." arXiv Preprint (2026). Available at https://arxiv.org/abs/2604.18216 (consolidates arXiv:2604.18216v3 and arXiv:2605.06451).
 * Amanatidis, Georgios, Haris Aziz, Georgios Birmpas, Aris Filos-Ratsikas, Bo Li, Hervé Moulin, Alexandros A. Voudouris, and Xiaowei Wu. "Fair division of indivisible goods: Recent progress and open questions." Artificial Intelligence (2023).
 * Chaudhury, Bhaskar Ray, Jugal Garg, and Kurt Mehlhorn. "EFX Exists for Three Agents." Journal of the ACM (2024).
 * Chaudhury, Bhaskar Ray, Telikepalli Kavitha, Kurt Mehlhorn, and Alkmini Sgouritsa. "A Little Charity Guarantees Almost Envy-Freeness." SIAM Journal on Computing (2021).
-* Mackenzie, Simon, and Mashbat Suzuki. "Counterexamples to EFX for Submodular and Subadditive Valuations." arXiv Preprint (2026).
+* Mackenzie, Simon, and Mashbat Suzuki. "Counterexamples to EFX for Submodular and Subadditive Valuations." arXiv Preprint (2026). Available at https://arxiv.org/abs/2605.06451 (merged into arXiv:2604.18216).
 * Plaut, Benjamin, and Tim Roughgarden. "Almost Envy-Freeness with General Valuations." SIAM Journal on Discrete Mathematics 34.2 (2020): 1039-1068.
 * Wentao He and Biaoshuai Tao. "EFX for Additive Chores: Nonexistence, Pareto Incompatibility, and Bi-Valued Existence". arXiv Preprint https://arxiv.org/pdf/2606.08872.
