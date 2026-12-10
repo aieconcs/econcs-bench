@@ -72,7 +72,7 @@ Does there exist a universal constant $C > 0$ such that, for any set of items $M
 
 - **Constant-Factor for Subadditive (Non-Static):** A breakthrough by Correa and Cristi (STOC 2023) gives an $\mathcal{O}(1)$ prophet inequality for subadditive valuations. However, this result is not achieved via static posted pricing, but rather relies on more complex dynamic pricing mechanisms.
 
-- **General Reductions to Posted Prices:** General Reductions to Posted Prices: Recent work (Banihashem, Hajiaghayi, Kowalski, Krysta, and Olkowski, SODA 2024) establishes a general reduction that can turn prophet inequalities into posted-price mechanisms. However, this reduction inherently relies on dynamic pricing and does not guarantee the existence of **static** prices.
+- **General Reductions to Posted Prices:** Recent work (Banihashem, Hajiaghayi, Kowalski, Krysta, and Olkowski, SODA 2024) establishes a general reduction that can turn prophet inequalities into posted-price mechanisms. However, this reduction inherently relies on dynamic pricing and does not guarantee the existence of **static** prices.
 
 - **Polynomial-Time Results for XOS:** While our open problem suspends computational constraints, it is worth noting that for XOS valuations, constant-factor approximations via static pricing can be achieved in polynomial time given suitable oracle access to the valuations (Dütting, Feldman, Kesselheim, and Lucier, FOCS 2017/SICOMP 2020).
 
