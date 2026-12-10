@@ -66,26 +66,27 @@ Does there exist a universal constant $C > 0$ such that, for any set of items $M
 
 ### Known Results
 
-- **Constant-Factor for XOS via Static Pricing:** Feldman, Gravin, and Lucier (2014) demonstrate a constant-factor approximation for the narrower class of XOS (fractionally subadditive) valuations using static posted prices. This serves as the blueprint for the type of result we hope to achieve (or refute) for general subadditive valuations. The factor 2 impossibility from the classic single-item prophet inequality is the best known impossibility. Showing a stronger lower bound would be interesting as well.
+- **Constant-Factor for XOS via Static Pricing:** Feldman, Gravin, and Lucier (SODA 2015) demonstrate a constant-factor approximation for the narrower class of XOS (fractionally subadditive) valuations using static posted prices. This serves as the blueprint for the type of result we hope to achieve (or refute) for general subadditive valuations. The factor 2 impossibility from the classic single-item prophet inequality is the best known impossibility. Showing a stronger lower bound would be interesting as well.
 
-- **SOTA Static Pricing for Subadditive:** If we restrict ourselves strictly to static posted pricing, the current state-of-the-art for subadditive valuations yields an $\mathcal{O}(\log \log m)$ approximation (Dütting, Feldman, Kesselheim, and Lucier, 2020).
+- **SOTA Static Pricing for Subadditive:** If we restrict ourselves strictly to static posted pricing, the current state-of-the-art for subadditive valuations yields an $\mathcal{O}(\log \log m)$ approximation (Dütting, Kesselheim, and Lucier, FOCS 2020/SICOMP 2024).
 
-- **Constant-Factor for Subadditive (Non-Static):** A breakthrough by Correa and Cristi (2023) gives an $\mathcal{O}(1)$ prophet inequality for subadditive valuations. However, this result is not achieved via static posted pricing, but rather relies on more complex dynamic pricing mechanisms.
+- **Constant-Factor for Subadditive (Non-Static):** A breakthrough by Correa and Cristi (STOC 2023) gives an $\mathcal{O}(1)$ prophet inequality for subadditive valuations. However, this result is not achieved via static posted pricing, but rather relies on more complex dynamic pricing mechanisms.
 
-- **General Reductions to Posted Prices:** Recent work (Dütting et al., 2023) establishes a general reduction that can turn prophet inequalities into posted-price mechanisms. However, this reduction inherently relies on dynamic pricing and does not guarantee the existence of **static** prices.
+- **General Reductions to Posted Prices:** General Reductions to Posted Prices: Recent work (Banihashem, Hajiaghayi, Kowalski, Krysta, and Olkowski, SODA 2024) establishes a general reduction that can turn prophet inequalities into posted-price mechanisms. However, this reduction inherently relies on dynamic pricing and does not guarantee the existence of **static** prices.
 
-- **Polynomial-Time Results for XOS:** While our open problem suspends computational constraints, it is worth noting that for XOS valuations, constant-factor approximations via static pricing can be achieved in polynomial time given suitable oracle access to the valuations (Dütting, Feldman, Kesselheim, and Lucier, 2016).
+- **Polynomial-Time Results for XOS:** While our open problem suspends computational constraints, it is worth noting that for XOS valuations, constant-factor approximations via static pricing can be achieved in polynomial time given suitable oracle access to the valuations (Dütting, Feldman, Kesselheim, and Lucier, FOCS 2017/SICOMP 2020).
 
 ### Key References
 
 Download the following papers read them carefully before proceeding.
 
-1. Feldman, Gravin, and Lucier, "Combinatorial Auctions via Posted Prices" (2014). Available at https://arxiv.org/pdf/1411.4916 — establishes the constant-factor result for XOS via static pricing.
+1. Feldman, Gravin, and Lucier, "Combinatorial Auctions via Posted Prices" (SODA 2015). Available at https://arxiv.org/pdf/1411.4916 — establishes the constant-factor result for XOS via static pricing.
 
-2. Dütting, Feldman, Kesselheim, and Lucier, "Prophet Inequalities Made Easy" (2020). Available at https://arxiv.org/pdf/2004.09784 — current state-of-the-art $\mathcal{O}(\log \log m)$ approximation for subadditive via static pricing.
+2. Dütting, Feldman, Kesselheim, and Lucier, "An $O(log log m)$ Prophet Inequality for Subadditive Combinatorial Auctions" (FOCS 2020/SICOMP 2024). Available at https://arxiv.org/pdf/2004.09784 — current state-of-the-art $\mathcal{O}(\log \log m)$ approximation for subadditive via static pricing.
 
-3. Correa and Cristi, "Prophet Inequalities for Subadditive Combinatorial Auctions" (2023). Available at https://www.dii.uchile.cl/~jcorrea/papers/Manuscripts/2023CC.pdf — breakthrough $\mathcal{O}(1)$ prophet inequality for subadditive (non-static).
+3. Correa and Cristi, "Prophet Inequalities for Subadditive Combinatorial Auctions" (STOC 2023). Available at https://www.dii.uchile.cl/~jcorrea/papers/Manuscripts/2023CC.pdf — breakthrough $\mathcal{O}(1)$ prophet inequality for subadditive (non-static).
 
 Also consult:
-- "Prophet Inequalities vs. Posted-Price Mechanisms" (2023). Available at https://livrepository.liverpool.ac.uk/3177238/1/Prophet\_Pricing\_Accepted.pdf — general reduction from prophet inequalities to dynamic posted prices.
-- Dütting, Feldman, Kesselheim, and Lucier, "Polynomial-Time Approximation Schemes for XOS Combinatorial Auctions" (2016). Available at https://arxiv.org/pdf/1612.03161 — polynomial-time results for XOS.
+- Banihashem, Hajiaghayi, Kowalski, Krysta, and Olkowski. "Power of Posted-price Mechanisms for Prophet Inequalities" (SODA 2024). Available at https://livrepository.liverpool.ac.uk/3177238/1/Prophet_Pricing_Accepted.pdf — general reduction from prophet inequalities to dynamic posted prices.
+
+- Dütting, Feldman, Kesselheim, and Lucier, "Prophet Inequalities Made Easy: Stochastic Optimization by Pricing Non-Stochastic Inputs" (FOCS 2017/SICOMP 2020). Available at https://arxiv.org/pdf/1612.03161 — polynomial-time results for XOS.
