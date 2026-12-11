@@ -3,7 +3,7 @@ name: Prophet Inequality for Subadditive CA
 contributor: Paul Duetting
 status: resolved-preprint
 claims:
-  - ref: "Yang Cai, Vineet Gupta, Yanchen Jiang, Christopher Liaw, Aranyak Mehta, Grigoris Velegkas, Di Wang, and Mingfei Zhao. Nearly Tight O(log log log m) Prophet Inequalities for Subadditive Combinatorial Auctions."
+  - ref: "Yang Cai, Vineet Gupta, Yanchen Jiang, Christopher Liaw, Aranyak Mehta, Grigoris Velegkas, Di Wang, and Mingfei Zhao. Nearly Tight O(\\log\ \\log\ \\log\ m) Prophet Inequalities for Subadditive Combinatorial Auctions."
     url: https://github.com/google-research/google-research/tree/master/cogentic_research_papers/subadditive_prophet_inequalities
     date: 2026-11-24
     venue: Preprint (GitHub)
@@ -29,14 +29,14 @@ claims:
 > November 2026) and Fotakis, Kritharidis, Platanos, and Tolias
 > ([preprint](https://github.com/harrisp28/Nearly-Tight-Bounds-for-Static-Item-Pricing-in-Subadditive-Combinatorial-Auctions/blob/main/subadditive.pdf),
 > November 2026) both show that static item prices achieve an
-> $O(\log\log\log m)$-approximation, improving the $O(\log\log m)$ bound cited
+> $O(\\log\ \\log\ \\log\ m)$-approximation, improving the $O(\\log\ \\log\ m)$ bound cited
 > below. Both also construct two-buyer instances, with a fixed and known arrival
 > order, on which no static item prices do better than an
-> $\Omega(\log\log\log m / \log\log\log\log m)$-approximation. The lower bound
+> $\Omega(\\log\ \\log\ \\log\ m / \\log\ \\log\ \\log\ \\log\ m)$-approximation. The lower bound
 > holds even with seller-favorable tie-breaking, and hence for any tie-breaking
 > rule. Together these determine the optimal ratio up to a
-> $\log\log\log\log m$ factor.
-> *Qualifications:* a $\log\log\log\log m$ gap remains between the upper and
+> $\\log\ \\log\ \\log\ \\log\ m$ factor.
+> *Qualifications:* a $\\log\ \\log\ \\log\ \\log\ m$ gap remains between the upper and
 > lower bounds. Neither preprint is on arXiv or peer reviewed yet; no Lean
 > formalization.
 
@@ -68,7 +68,7 @@ Does there exist a universal constant $C > 0$ such that, for any set of items $M
 
 - **Constant-Factor for XOS via Static Pricing:** Feldman, Gravin, and Lucier (SODA 2015) demonstrate a constant-factor approximation for the narrower class of XOS (fractionally subadditive) valuations using static posted prices. This serves as the blueprint for the type of result we hope to achieve (or refute) for general subadditive valuations. The factor 2 impossibility from the classic single-item prophet inequality is the best known impossibility. Showing a stronger lower bound would be interesting as well.
 
-- **SOTA Static Pricing for Subadditive:** If we restrict ourselves strictly to static posted pricing, the current state-of-the-art for subadditive valuations yields an $\mathcal{O}(\log \log m)$ approximation (Dütting, Kesselheim, and Lucier, FOCS 2020/SICOMP 2024).
+- **SOTA Static Pricing for Subadditive:** If we restrict ourselves strictly to static posted pricing, the current state-of-the-art for subadditive valuations yields an $\mathcal{O}(\log\ \log\ m)$ approximation (Dütting, Kesselheim, and Lucier, FOCS 2020/SICOMP 2024).
 
 - **Constant-Factor for Subadditive (Non-Static):** A breakthrough by Correa and Cristi (STOC 2023) gives an $\mathcal{O}(1)$ prophet inequality for subadditive valuations. However, this result is not achieved via static posted pricing, but rather relies on more complex dynamic pricing mechanisms.
 
@@ -82,7 +82,7 @@ Download the following papers read them carefully before proceeding.
 
 1. Feldman, Gravin, and Lucier, "Combinatorial Auctions via Posted Prices" (SODA 2015). Available at https://arxiv.org/pdf/1411.4916 — establishes the constant-factor result for XOS via static pricing.
 
-2. Dütting, Kesselheim, and Lucier, "An $O(\log \log m)$ Prophet Inequality for Subadditive Combinatorial Auctions" (FOCS 2020/SICOMP 2024). Available at https://arxiv.org/pdf/2004.09784 — current state-of-the-art $\mathcal{O}(\log \log m)$ approximation for subadditive via static pricing.
+2. Dütting, Kesselheim, and Lucier, "An $O(\log\ \log\ m)$ Prophet Inequality for Subadditive Combinatorial Auctions" (FOCS 2020/SICOMP 2024). Available at https://arxiv.org/pdf/2004.09784 — current state-of-the-art $\mathcal{O}(\log\ \log\ m)$ approximation for subadditive via static pricing.
 
 3. Correa and Cristi, "Prophet Inequalities for Subadditive Combinatorial Auctions" (STOC 2023). Available at https://www.dii.uchile.cl/~jcorrea/papers/Manuscripts/2023CC.pdf — breakthrough $\mathcal{O}(1)$ prophet inequality for subadditive (non-static).
 
