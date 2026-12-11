@@ -56,7 +56,7 @@ The benchmark is the expected offline optimal social welfare: $\mathbb{E}[\text{
 
 ### Research Goal
 
-Does there exist a universal constant $C > 0$ such that, for any set of items $M$ and any set of independent subadditive valuation distributions $\{D_i\}_{i \in N}$, there exists a static item price vector $p \in \mathbb{R}_{\geq 0}^m$ guaranteeing an expected social welfare of at least $\frac{1}{C} \mathbb{E}[\text{OPT}]$?
+Does there exist a universal constant $C > 0$ such that, for any set of items $M$ and any set of independent subadditive valuation distributions $\{\mathcal{D}_{i}\}_{i \in N}$, there exists a static item price vector $p \in \mathbb{R}_{\geq 0}^m$ guaranteeing an expected social welfare of at least $\frac{1}{C} \mathbb{E}[\text{OPT}]$?
 
 **Qualifications and Assumptions:**
 
