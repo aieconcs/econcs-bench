@@ -3,7 +3,7 @@ name: Prophet Inequality for Subadditive CA
 contributor: Paul Duetting
 status: resolved-preprint
 claims:
-  - ref: "Yang Cai, Vineet Gupta, Yanchen Jiang, Christopher Liaw, Aranyak Mehta, Grigoris Velegkas, Di Wang, and Mingfei Zhao. Nearly Tight O(\log \log \log m) Prophet Inequalities for Subadditive Combinatorial Auctions."
+  - ref: "Yang Cai, Vineet Gupta, Yanchen Jiang, Christopher Liaw, Aranyak Mehta, Grigoris Velegkas, Di Wang, and Mingfei Zhao. Nearly Tight O(log log log m) Prophet Inequalities for Subadditive Combinatorial Auctions."
     url: https://github.com/google-research/google-research/tree/master/cogentic_research_papers/subadditive_prophet_inequalities
     date: 2026-11-24
     venue: Preprint (GitHub)
