@@ -56,7 +56,7 @@ The benchmark is the expected offline optimal social welfare: $\mathbb{E}[\text{
 
 ### Research Goal
 
-Does there exist a universal constant $C > 0$ such that, for any set of items $M$ and any set of independent subadditive valuation distributions $\{\mathcal{D}_i\}_{i \in N}$, there exists a static item price vector $p \in \mathbb{R}_{\geq 0}^m$ guaranteeing an expected social welfare of at least $\frac{1}{C} \mathbb{E}[\text{OPT}]$?
+Does there exist a universal constant $C > 0$ such that, for any set of items $M$ and any set of independent subadditive valuation distributions $\{D_i\}_{i \in N}$, there exists a static item price vector $p \in \mathbb{R}_{\geq 0}^m$ guaranteeing an expected social welfare of at least $\frac{1}{C} \mathbb{E}[\text{OPT}]$?
 
 **Qualifications and Assumptions:**
 
@@ -82,7 +82,7 @@ Download the following papers read them carefully before proceeding.
 
 1. Feldman, Gravin, and Lucier, "Combinatorial Auctions via Posted Prices" (SODA 2015). Available at https://arxiv.org/pdf/1411.4916 — establishes the constant-factor result for XOS via static pricing.
 
-2. Dütting, Kesselheim, and Lucier, "An $O(\log \log m)$ Prophet Inequality for Subadditive Combinatorial Auctions" (FOCS 2020/SICOMP 2024). Available at https://arxiv.org/pdf/2004.09784 — current state-of-the-art $\mathcal{O}(\log \log m)$ approximation for subadditive via static pricing.
+2. Dütting, Kesselheim, and Lucier, "An $O(log\; log\; m)$ Prophet Inequality for Subadditive Combinatorial Auctions" (FOCS 2020/SICOMP 2024). Available at https://arxiv.org/pdf/2004.09784 — current state-of-the-art $\mathcal{O}(\log \log m)$ approximation for subadditive via static pricing.
 
 3. Correa and Cristi, "Prophet Inequalities for Subadditive Combinatorial Auctions" (STOC 2023). Available at https://www.dii.uchile.cl/~jcorrea/papers/Manuscripts/2023CC.pdf — breakthrough $\mathcal{O}(1)$ prophet inequality for subadditive (non-static).
 
