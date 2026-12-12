@@ -1,9 +1,26 @@
 ---
 name: Revelation Gap for MHR Pricing from One Sample
 contributor: Jason Hartline
+status: partial
+claims:
+  - ref: "Han Wu. Optimal posted pricing from one sample under monotone hazard rates."
+    url: https://github.com/mimaowang/one-sample-mhr-pricing/tree/0e0977f821352b51131c4f200488ecbcf29f8be5
+    date: 2026-12-12
+    venue: GitHub proof repository
+    outcome: partial
+    ai_assisted: true
+    lean: full
 ---
 
 ## Revelation Gap for MHR Pricing from One Sample
+
+> [!NOTE]
+> **Status: partial progress.** Han Wu ([Lean proof and proof guide](https://github.com/mimaowang/one-sample-mhr-pricing/tree/0e0977f821352b51131c4f200488ecbcf29f8be5),
+> December 2026) gives the tight truthful MHR factor
+> $\beta_\ast \approx 1.545078727886$. A fixed multiplier of the sample
+> attains it, even when competing with all randomized posted prices
+> that depend on the sample. The Lean proof covers this pricing result.
+> The result leaves the strategic factor and the full gap unresolved.
 
 ### Background
 
