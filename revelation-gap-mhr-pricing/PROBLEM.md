@@ -1,9 +1,27 @@
 ---
 name: Revelation Gap for MHR Pricing from One Sample
 contributor: Jason Hartline
+status: partial
+claims:
+  - ref: "Han Wu. Optimal posted pricing from one sample under monotone hazard rates."
+    url: https://github.com/mimaowang/one-sample-mhr-pricing/tree/5002803ebc7714aee38619ab39146099df998711
+    date: 2026-12-12
+    venue: GitHub proof repository
+    outcome: partial
+    ai_assisted: true
+    lean: full
 ---
 
 ## Revelation Gap for MHR Pricing from One Sample
+
+> [!NOTE]
+> **Partial progress.** [Han Wu (December 2026)](https://github.com/mimaowang/one-sample-mhr-pricing/tree/5002803ebc7714aee38619ab39146099df998711)
+> proved in Lean that the optimal truthful approximation factor is
+> approximately 1.545078727886. A fixed multiple of the sample attains
+> the exact factor and guarantees about 64.7216% of monopoly revenue on
+> every MHR distribution. No randomized posted price based on the sample
+> can guarantee a larger share, even without scale invariance. This result
+> leaves the strategic factor and the full revelation gap open.
 
 ### Background
 

@@ -27,7 +27,7 @@ Benchmark suite of open research challenges in Economics and Computation (EconCS
 | PCP for PPAD | Aviad Rubinstein | Resolved (preprint) | Partial | [pcp-for-ppad](pcp-for-ppad/PROBLEM.md) |
 | Prophet Inequality for Subadditive CA | Paul Duetting | Resolved (preprint) | None | [prophet-inequality-for-subadditive-ca](prophet-inequality-for-subadditive-ca/PROBLEM.md) |
 | Query Complexity of Tarski Fixed Points | Aviad Rubinstein | Partial progress | None | [query-complexity-of-tarski](query-complexity-of-tarski/PROBLEM.md) |
-| Revelation Gap for MHR Pricing from One Sample | Jason Hartline | Open | — | [revelation-gap-mhr-pricing](revelation-gap-mhr-pricing/PROBLEM.md) |
+| Revelation Gap for MHR Pricing from One Sample | Jason Hartline | Partial progress | Full | [revelation-gap-mhr-pricing](revelation-gap-mhr-pricing/PROBLEM.md) |
 | Revelation Gap for Public-Budget Welfare Maximization | Jason Hartline | Open | — | [revelation-gap-public-budget-welfare](revelation-gap-public-budget-welfare/PROBLEM.md) |
 | Revenue Gap Between Myerson and Anonymous Reserves | Jerry Anunrojwong | Open | — | [myerson-vs-anonymous-reserve](myerson-vs-anonymous-reserve/PROBLEM.md) |
 | Revenue Optimal DSIC Auction | Yanchen Jiang, David Parkes, Tonghan Wang | Partial progress | None | [revenue-optimal-dsic-auction](revenue-optimal-dsic-auction/PROBLEM.md) |
