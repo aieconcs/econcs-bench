@@ -1,8 +1,15 @@
 ---
 name: Revelation Gap for MHR Pricing from One Sample
 contributor: Jason Hartline
-status: partial
+status: resolved-preprint
 claims:
+  - ref: "Han Wu. The Revelation Gap for Single-Sample Pricing under Monotone Hazard Rates."
+    url: https://github.com/mimaowang/mhr-revelation-gap/blob/174088c6cd8204bf568e5a5067843399de1116be/paper/revelation-gap.pdf
+    date: 2026-12-13
+    venue: GitHub preprint
+    outcome: resolved
+    ai_assisted: true
+    lean: full
   - ref: "Han Wu. Optimal posted pricing from one sample under monotone hazard rates."
     url: https://github.com/mimaowang/one-sample-mhr-pricing/tree/5002803ebc7714aee38619ab39146099df998711
     date: 2026-12-12
@@ -15,13 +22,16 @@ claims:
 ## Revelation Gap for MHR Pricing from One Sample
 
 > [!NOTE]
-> **Partial progress.** [Han Wu (December 2026)](https://github.com/mimaowang/one-sample-mhr-pricing/tree/5002803ebc7714aee38619ab39146099df998711)
-> proved in Lean that the optimal truthful approximation factor is
-> approximately 1.545078727886. A fixed multiple of the sample attains
-> the exact factor and guarantees about 64.7216% of monopoly revenue on
-> every MHR distribution. No randomized posted price based on the sample
-> can guarantee a larger share, even without scale invariance. This result
-> leaves the strategic factor and the full revelation gap open.
+> **Status: resolved (preprint).** [Han Wu (2026)](https://github.com/mimaowang/mhr-revelation-gap/blob/174088c6cd8204bf568e5a5067843399de1116be/paper/revelation-gap.pdf)
+> gives both tight factors and their ratio for the
+> [MHR model in EconCSLib](https://github.com/gametheoryinlean/EconCSLib/blob/50ce658e1eee1931350e7b8595312f76ef2487c9/EconCSLib/OpenProblem/New/RevelationGapMHRPricing/Problem.lean).
+> The strategic factor is an absolutely convergent series of rational
+> numbers with an explicit truncation error. The mechanism offers a fixed
+> set of actions before the prior is known and must meet the guarantee in
+> every equilibrium. The [Lean proof](https://github.com/mimaowang/mhr-revelation-gap/blob/174088c6cd8204bf568e5a5067843399de1116be/Solution.lean)
+> covers all three quantities. The optimal simple bid format, general
+> interactive protocols and other distribution classes remain separate
+> questions.
 
 ### Background
 
