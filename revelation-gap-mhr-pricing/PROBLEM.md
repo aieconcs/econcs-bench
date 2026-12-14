@@ -4,7 +4,7 @@ contributor: Jason Hartline
 status: resolved-preprint
 claims:
   - ref: "Han Wu. The Revelation Gap for Single-Sample Pricing under Monotone Hazard Rates."
-    url: https://github.com/mimaowang/mhr-revelation-gap/blob/174088c6cd8204bf568e5a5067843399de1116be/paper/revelation-gap.pdf
+    url: https://github.com/mimaowang/mhr-revelation-gap/blob/b9605b7e84c505c38bc227c921cd5e0d9621690d/paper/revelation-gap.pdf
     date: 2026-12-13
     venue: GitHub preprint
     outcome: resolved
@@ -22,16 +22,17 @@ claims:
 ## Revelation Gap for MHR Pricing from One Sample
 
 > [!NOTE]
-> **Status: resolved (preprint).** [Han Wu (2026)](https://github.com/mimaowang/mhr-revelation-gap/blob/174088c6cd8204bf568e5a5067843399de1116be/paper/revelation-gap.pdf)
-> gives both tight factors and their ratio for the
-> [MHR model in EconCSLib](https://github.com/gametheoryinlean/EconCSLib/blob/50ce658e1eee1931350e7b8595312f76ef2487c9/EconCSLib/OpenProblem/New/RevelationGapMHRPricing/Problem.lean).
-> The strategic factor is an absolutely convergent series of rational
-> numbers with an explicit truncation error. The mechanism offers a fixed
-> set of actions before the prior is known and must meet the guarantee in
-> every equilibrium. The [Lean proof](https://github.com/mimaowang/mhr-revelation-gap/blob/174088c6cd8204bf568e5a5067843399de1116be/Solution.lean)
-> covers all three quantities. The optimal simple bid format, general
-> interactive protocols and other distribution classes remain separate
-> questions.
+> **Status: resolved (preprint).** [Han Wu (2026)](https://github.com/mimaowang/mhr-revelation-gap/blob/b9605b7e84c505c38bc227c921cd5e0d9621690d/paper/revelation-gap.pdf)
+> gives both tight factors and their ratio in
+> [EconCSLib's one-sample MHR model](https://github.com/gametheoryinlean/EconCSLib/blob/50ce658e1eee1931350e7b8595312f76ef2487c9/EconCSLib/OpenProblem/New/RevelationGapMHRPricing/Problem.lean).
+> The [first version](https://github.com/mimaowang/mhr-revelation-gap/blob/174088c6cd8204bf568e5a5067843399de1116be/paper/revelation-gap.pdf)
+> expresses the strategic factor as an absolutely convergent series with
+> an explicit error bound. The [Lean proof](https://github.com/mimaowang/mhr-revelation-gap/blob/b9605b7e84c505c38bc227c921cd5e0d9621690d/Solution.lean)
+> verifies all three quantities. The December 14 revision gives a menu
+> that guarantees 80.1% of monopoly revenue in every equilibrium. It also
+> [bounds the gap](https://github.com/mimaowang/mhr-revelation-gap/blob/b9605b7e84c505c38bc227c921cd5e0d9621690d/Results/Option.lean)
+> strictly between 1.23760806 and 1.25725142. Whether any menu attains the
+> optimal guarantee on the full MHR class remains open.
 
 ### Background
 
