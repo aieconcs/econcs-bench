@@ -1,9 +1,38 @@
 ---
 name: Revelation Gap for MHR Pricing from One Sample
 contributor: Jason Hartline
+status: resolved-preprint
+claims:
+  - ref: "Han Wu. The Revelation Gap for Single-Sample Pricing under Monotone Hazard Rates."
+    url: https://github.com/mimaowang/mhr-revelation-gap/blob/b9605b7e84c505c38bc227c921cd5e0d9621690d/paper/revelation-gap.pdf
+    date: 2026-12-13
+    venue: GitHub preprint
+    outcome: resolved
+    ai_assisted: true
+    lean: full
+  - ref: "Han Wu. Optimal posted pricing from one sample under monotone hazard rates."
+    url: https://github.com/mimaowang/one-sample-mhr-pricing/tree/5002803ebc7714aee38619ab39146099df998711
+    date: 2026-12-12
+    venue: GitHub proof repository
+    outcome: partial
+    ai_assisted: true
+    lean: full
 ---
 
 ## Revelation Gap for MHR Pricing from One Sample
+
+> [!NOTE]
+> **Status: resolved (preprint).** [Han Wu (2026)](https://github.com/mimaowang/mhr-revelation-gap/blob/b9605b7e84c505c38bc227c921cd5e0d9621690d/paper/revelation-gap.pdf)
+> gives both tight factors and their ratio in
+> [EconCSLib's one-sample MHR model](https://github.com/gametheoryinlean/EconCSLib/blob/50ce658e1eee1931350e7b8595312f76ef2487c9/EconCSLib/OpenProblem/New/RevelationGapMHRPricing/Problem.lean).
+> The [first version](https://github.com/mimaowang/mhr-revelation-gap/blob/174088c6cd8204bf568e5a5067843399de1116be/paper/revelation-gap.pdf)
+> expresses the strategic factor as an absolutely convergent series with
+> an explicit error bound. The [Lean proof](https://github.com/mimaowang/mhr-revelation-gap/blob/b9605b7e84c505c38bc227c921cd5e0d9621690d/Solution.lean)
+> verifies all three quantities. The December 14 revision gives a menu
+> that guarantees 80.1% of monopoly revenue in every equilibrium. It also
+> [bounds the gap](https://github.com/mimaowang/mhr-revelation-gap/blob/b9605b7e84c505c38bc227c921cd5e0d9621690d/Results/Option.lean)
+> strictly between 1.23760806 and 1.25725142. Whether any menu attains the
+> optimal guarantee on the full MHR class remains open.
 
 ### Background
 
