@@ -1,9 +1,31 @@
 ---
 name: Operational Characterizations of Informational Substitutes and Complements
 contributor: Yiling Chen
+status: resolved-preprint
+claims:
+  - ref: "Han Wu. Partial Disclosure and the Demand for Information."
+    url: https://github.com/mimaowang/informational-substitutes-complements/blob/a58528415cfc08701056c02a2b0b5397fb8f69e9/paper/partial-disclosure.pdf
+    date: 2026-12-22
+    venue: GitHub preprint
+    outcome: resolved
+    ai_assisted: true
+    lean: full
 ---
 
 ## Operational Characterizations of Informational Substitutes and Complements
+
+> [!NOTE]
+> **Status: resolved (preprint).** Han Wu
+> ([preprint](https://github.com/mimaowang/informational-substitutes-complements/blob/a58528415cfc08701056c02a2b0b5397fb8f69e9/paper/partial-disclosure.pdf), Theorem 3)
+> claims a solution under the first research goal (structural characterization).
+> For any finite joint law and real-valued convex score, the tests characterize
+> weak, moderate and strong substitutes and complements. For instance, a failure
+> of strong complementarity can be witnessed by pooling at most as many readings
+> as there are states.
+> *Qualifications:* The [Lean proof](https://github.com/mimaowang/informational-substitutes-complements/blob/a58528415cfc08701056c02a2b0b5397fb8f69e9/Solution.lean#L1378-L1440)
+> covers all six equivalences in [EconCSLib's formulation](https://github.com/gametheoryinlean/EconCSLib/blob/e4b6302a8b6743c9ba57597be67d85814fccc619/EconCSLib/OpenProblem/New/InformationalSubstitutesComplements/Problem.lean#L941-L974).
+> General scores can still require continuous mixing weights. The paper gives
+> finite tests for finite action sets. The preprint has not been peer reviewed.
 
 ### Problem Description
 
