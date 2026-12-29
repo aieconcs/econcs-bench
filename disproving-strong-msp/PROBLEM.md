@@ -34,7 +34,7 @@ claims:
 > unified treatment of this result. Earlier steps: Singla
 > ([arXiv:2609.14555](https://arxiv.org/abs/2609.14555)) proved the (weak)
 > Matroid Secretary Conjecture with a $1/4$ guarantee; Chan, Lin, and Wang
-> ([arXiv:2609.17782](https://arxiv.org/abs/2609.17782)) improved this to about
+> ([arXiv:2609.17782v2](https://arxiv.org/abs/2609.17782v2)) improved this to about
 > $1/3.1462$; and Abdi, Banihashem, Hajiaghayi, and Mittal
 > ([arXiv:2609.19118](https://arxiv.org/abs/2609.19118)) and Bérczi, Dughmi,
 > Livanos, Soto, and Verdugo ([arXiv:2609.20797](https://arxiv.org/abs/2609.20797))
