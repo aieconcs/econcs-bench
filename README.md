@@ -17,7 +17,7 @@ Benchmark suite of open research challenges in Economics and Computation (EconCS
 | Deterministic CA for Subadditive Bidders | Shahar Dobzinski | Open | — | [deterministic-subadditive-ca](deterministic-subadditive-ca/PROBLEM.md) |
 | Disproving Strong MSP | Anonymous Contribution | Resolved (preprint) | None | [disproving-strong-msp](disproving-strong-msp/PROBLEM.md) |
 | DSIC Mechanisms for Multi-Unit Auctions | Noam Nisan | Open | — | [multi-unit-dsic](multi-unit-dsic/PROBLEM.md) |
-| EFX Approximation and Charity | Simina Branzei | Open | — | [efx-approximation-and-charity](efx-approximation-and-charity/PROBLEM.md) |
+| EFX Approximation and Charity | Simina Branzei | Partial progress | Full | [efx-approximation-and-charity](efx-approximation-and-charity/PROBLEM.md) |
 | EFX for Additive Valuations | Simina Branzei and Ariel Procaccia | Open | — | [efx-additive-existence](efx-additive-existence/PROBLEM.md) |
 | Existence of PMMS and Epistemic PMMS for Additive Valuations | Michal Feldman | Open | — | [existence-of-pmms-and-epistemic-pmms-for-additive-valuations](existence-of-pmms-and-epistemic-pmms-for-additive-valuations/PROBLEM.md) |
 | Informational Substitutes and Complements | Yiling Chen | Resolved (preprint) | Full | [informational-substitutes-complements](informational-substitutes-complements/PROBLEM.md) |
