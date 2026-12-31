@@ -1,9 +1,31 @@
 ---
 name: EFX Approximation, Charity, and Chores
 contributor: Simina Branzei
+status: partial
+claims:
+  - ref: "Dan Stinga. Sharing Chores among Three Agents: 3/2-EFX and the Plastic Number."
+    url: https://doi.org/10.5281/zenodo.25773089
+    date: 2026-12-30
+    venue: Zenodo preprint
+    outcome: partial
+    ai_assisted: true
+    lean: full
 ---
 
 ## Envy-Freeness up to Any Good (EFX): Approximations, Charity, and Chores
+
+> [!NOTE]
+> **Status: partial progress.** Stinga
+> ([preprint](https://doi.org/10.5281/zenodo.25773089), December 2026) proves
+> that three agents with additive costs always have a $3/2$-EFX allocation of
+> chores, for any number of chores (goal (3)); the best known factor was $2$.
+> Two additive agents are enough: the third may have any monotone cost function
+> and is envy-free. With this guarantee, no factor below $\rho\approx 1.3247$,
+> the real root of $x^3=x+1$, is possible.
+> *Qualifications:* three agents only; the best factor for additive costs
+> remains open, also for three agents. Goals (1) and (2) are not addressed. Not
+> yet peer reviewed; all numbered statements are proved in
+> [Lean 4](https://github.com/DanStinga/efx-chores-three-agents).
 
 ### Problem Description
 
